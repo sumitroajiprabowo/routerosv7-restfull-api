@@ -23,7 +23,7 @@ This library is a wrapper for the RouterOS v7 Rest API. It provides a simple way
 |DELETE| remove  | Delete a record                                         |
 | POST|      | Universal method to get access to all console commands  |
 
-for more info see: https://help.mikrotik.com/docs/display/ROS/REST+API#RESTAPI-Overview
+for more info see: https://manual.mikrotik.com/docs/developer-guides/rest-api/
 
 ## Overview
 Package routerosv7_restfull_api functions:
@@ -305,7 +305,7 @@ func main() {
 ```
 
 ### SSL Certificates on RouterOS v7
-To use secure HTTPS, set up certificates on RouterOS v7. More information can be found [here](https://help.mikrotik.com/docs/display/ROS/Certificates).
+To use secure HTTPS, set up certificates on RouterOS v7. More information can be found [here](https://manual.mikrotik.com/docs/authentication-authorization-accounting/certificates/).
 
 ```shell
 /certificate
