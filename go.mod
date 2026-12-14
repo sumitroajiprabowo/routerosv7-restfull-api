@@ -1,3 +1,4 @@
+// Deprecated: use github.com/Cepat-Kilat-Teknologi/go-routeros/rest instead.
 module github.com/sumitroajiprabowo/routerosv7-restfull-api
 
 go 1.21.2

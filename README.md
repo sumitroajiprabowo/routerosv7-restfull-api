@@ -1,3 +1,14 @@
+> [!WARNING]
+> **This library is no longer maintained.** Use [go-routeros](https://github.com/Cepat-Kilat-Teknologi/go-routeros) instead. Its `rest` package covers the same REST API, and its `api` package adds the API protocol for RouterOS v6 and v7.
+>
+> ```bash
+> go get github.com/Cepat-Kilat-Teknologi/go-routeros
+> ```
+>
+> Moving over takes a few lines: see the [migration guide](https://github.com/Cepat-Kilat-Teknologi/go-routeros/blob/main/docs/MIGRATION.md).
+>
+> Security note: when an HTTPS handshake fails, this library retries the request over plain HTTP, sending the credentials unencrypted. go-routeros v0.5.0 and later return the error instead.
+
 ## RouterOS v7 Rest API Client 
 [![Go Report Card](https://goreportcard.com/badge/github.com/sumitroajiprabowo/routerosv7-restfull-api)](https://goreportcard.com/report/github.com/sumitroajiprabowo/routerosv7-restfull-api)
 ## Description
